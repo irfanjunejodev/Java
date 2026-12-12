@@ -1,0 +1,30 @@
+# Compiled Java files
+*.class
+
+# Log files
+*.log
+
+# Build directories
+bin/
+out/
+target/
+build/
+
+# VS Code settings
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
